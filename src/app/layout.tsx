@@ -1,4 +1,5 @@
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata } from "next";
 import { GlobalRouteLoader } from "@/components/global-route-loader";
 import { ThemeProvider } from "@/components/theme-provider";
@@ -82,6 +83,7 @@ export default function RootLayout({
           {children}
         </ThemeProvider>
         {isVercelAnalyticsEnabled ? <Analytics /> : null}
+        <SpeedInsights />
       </body>
     </html>
   );
